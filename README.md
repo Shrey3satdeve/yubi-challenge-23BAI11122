@@ -7,30 +7,23 @@ A deterministic, local audit pipeline for synthetic voice-agent transcripts. It 
 - Python 3.11+
 - Docker (optional, for the one-command container workflow)
 
-Dependencies are pinned in \
-equirements.txt\.
+Dependencies are pinned in requirements.txt.
 
 ## Run In Docker
 
 Build the image once:
 
-\\\sh
-docker build -t voice-agent-audit .
-\\\
+    docker build -t voice-agent-audit .
 
 Run the complete pytest suite followed by the 100,000-call benchmark:
 
-\\\sh
-docker run --rm voice-agent-audit
-\\\
+    docker run --rm voice-agent-audit
 
 ## Run Locally
 
-\\\sh
-python -m pip install -r requirements.txt
-python -m pytest -q
-python -m src.main
-\\\
+    python -m pip install -r requirements.txt
+    python -m pytest -q
+    python -m src.main
 
 ## Benchmark Output
 
